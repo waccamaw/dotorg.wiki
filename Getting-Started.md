@@ -31,12 +31,28 @@ From here you can reach everything your ring gives you:
 
 - **The Tribal Record** — the tribe's knowledge library.
   → [Guide](The-Tribal-Record)
+- **Meetings & the podcast** — the meeting archive and the tribe's podcast.
+  → [Guide](Meetings-and-Podcast)
 - **API access** — get a personal key to query the record from your own tools.
   → [Guide](API-Access)
-- **Your record** — the details the tribe holds for you.
+- **The User Guide** — this guide, available right inside the portal once you're
+  signed in.
 
-If you're a member of **leadership**, you'll also see the roll book, the contact
-directory, engagement tools, and the cost console.
+## Your record
+
+The tribe keeps a record for you. Signed in, you can:
+
+- **See your record** — your membership status, member-since date, tribal ID,
+  and the contact details on file.
+- **Update your contact info** — your name, email, phone, and mailing address,
+  plus your newsletter preference. (Membership status, IDs, and official fields
+  are maintained by the tribe's recordkeeper, not self-service — if one of those
+  is wrong, contact leadership.) Every change you make is logged, and you get a
+  confirmation email.
+- **Add a photo** — upload a photo for your member record (JPG/PNG, up to 5 MB).
+
+If you're a member of **leadership**, you'll also see the roll-management tools,
+the contact directory, and the cost console.
 → [For leadership](For-Leadership)
 
 ## Signing out

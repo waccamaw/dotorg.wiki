@@ -21,8 +21,10 @@ member and as a member of leadership, and how the platform is put together.
 | [What is orgware](What-is-orgware) | Everyone | The platform, the pieces, the rings of access |
 | [Getting Started](Getting-Started) | Members | Signing in (no password), the member portal |
 | [The Tribal Record](The-Tribal-Record) | Members | The knowledge library — records, sources, verification |
-| [API Access](API-Access) | Members / builders | Per-member API keys and the query API |
-| [For Leadership](For-Leadership) | Leadership | The roll book, directory, engagement, and the cost console |
+| [Meetings & Podcast](Meetings-and-Podcast) | Everyone | The meeting archive + the Apple-compatible podcast |
+| [API Access](API-Access) | Members / builders | Per-member API keys, the MCP endpoint, the query console |
+| [Contact & Directory](Contact-and-Outreach) | Everyone / Leadership | Public contact forms + the leadership directory |
+| [For Leadership](For-Leadership) | Leadership | Roll management, the directory, and the cost console |
 | [How orgware Is Built](How-orgware-Is-Built) | Curious / operators | The orgware stack and the four services |
 | [Maintaining This Guide](Maintaining-This-Guide) | Editors | How the guide stays current (screenshots + release cycle) |
 
